@@ -17,6 +17,6 @@ Wednesday
 - show the fridge page 
 - get magnet render on page 
 - clean up user registration page
--  add magnet functionality home page 
--do some staying 
+- add magnet functionality home page 
+-styleing our page  
  
