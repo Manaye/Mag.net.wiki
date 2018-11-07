@@ -12,4 +12,11 @@
 -add css grid to form on login and registration 
 -add the fridge page 
 -grid layout tablet and disc top device 
+
+Wednesday
+- show the fridge page 
+- get magnet render on page 
+- clean up user registration page
+-  add magnet functionality home page 
+-do some staying 
  
