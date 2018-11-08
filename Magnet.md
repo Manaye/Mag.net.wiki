@@ -18,5 +18,13 @@ Wednesday
 - get magnet render on page 
 - clean up user registration page
 - add magnet functionality home page 
--styleing our page  
+-styling our page  
+
+ Thursday
+
+- to get data from back end to front end 
+- cleanup our server.js
+- add extra parameter on user page
+-make sure our style works for all device 
+
  
